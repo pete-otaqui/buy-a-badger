@@ -1,0 +1,11 @@
+# Per-person badges from tools/provision.py
+build/
+# Written here if you run main.py over `mpremote mount`
+firmware/state.json
+
+out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store

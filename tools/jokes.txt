@@ -1,0 +1,30 @@
+Santa checks his list twice because the first pass is only eventually consistent. The elves call it a race condition. The children call it a very confusing lump of coal.
+Why did Santa move off the monolith? One sleigh, one driver, one night, no rollback. Now he has 400 microsleighs, and nobody knows which one has the presents.
+How does Santa deploy to every house on Earth in one night? No tests, no staging, straight down the chimney, and back at the North Pole before anyone wakes up.
+Why do programmers mix up Halloween and Christmas? Because Oct 31 equals Dec 25. It is an old joke, but so is fruitcake, and we still pass that round every year.
+Rudolph asked for a raise. Santa said the budget was tight this year. Rudolph said fine, enjoy the fog. Rudolph now has a corner stable and a company sleigh.
+What do you call an elf who refuses to write documentation? A rebel without a clause. What do you call the elf who maintains the toys afterwards? Exhausted.
+My advent calendar is run like a software project. We are on door nine, it is the 24th, and somebody has already eaten the chocolate meant for the final release.
+Why was the snowman rummaging through the bag of carrots? He was picking his nose. His doctor says he is fine, but should avoid long meetings in warm rooms.
+I asked Santa for a bug-free release. He laughed so hard he had to sit down, then asked if I would like a unicorn instead, and what colour it should be.
+Santa keeps the Christmas tree in git. Every year some elf force-pushes to it, which is why there are needles all over the carpet and nobody can find the star.
+What do you get if you cross a snowman with a vampire? Frostbite. What do you get if you cross a snowman with a deadline? A puddle and a very apologetic email.
+The three wise men were clearly consultants. They followed a star, turned up late, handed over gold, frankincense and myrrh, and never once mentioned nappies.
+Why is Christmas just like a day at the office? You do all of the work, and someone in a big suit gets all the credit. At least this one leaves you a present.
+Our tree lights are wired in series, so when one fails they all go dark. We used to call that a faulty set. Now we call it a tightly coupled distributed system.
+The recipe said the turkey would take four hours. We doubled it, added a buffer, and still served dinner at nine. The sprouts have been moved to phase two.
+What do reindeer hang on the tree? Horn-aments. Who keeps telling them jokes like that? Blitzen. Why does nobody stop Blitzen? It is a long flight with no wifi.
+Santa's sleigh has no brakes, no seat belts and no insurance, and it navigates by one glowing nose. The auditors would like a quick chat with him in January.
+Why does Santa have three gardens? So he can hoe, hoe, hoe. Why does he have only one keyboard? The elves hid the rest after he replied to all again.
+Our Secret Santa ran on a random number generator. It was seeded with zero, so all eleven of us bought a gift for Dave. Dave says the system works very well.
+Knock knock. Who's there? Mary. Mary who? Mary Christmas. Knock knock. Who's there? QA. QA who? QA, and your door opens outwards, which is not in the spec.
+What did the elf say when the toy factory went down? Have you tried turning the snow globe upside down and back again? It fixed nothing, but it looked wonderful.
+Good King Wenceslas phoned for a pizza. They asked how he would like it. Deep pan, crisp and even. Delivery was slow, because the snow lay round about.
+Santa tried working remotely for a year. Every chimney visit began with five minutes of "you're on mute", and most of Belgium got a calendar invite, not a bike.
+Why did the gingerbread man go to the doctor? He was feeling crumby. The doctor cleared his cookies, rebooted him, and told him to stay well away from milk.
+My smart tree needs an account, an app and a firmware update before it will twinkle. My grandmother's tree needs a plug. Guess which one is lit on Christmas Day.
+What is the best Christmas present in the world? A broken drum. You just can't beat it. The second best is socks, as your family will confirm by sheer volume.
+Santa keeps a naughty list and a nice list. Legal would like to know where they are stored, who has access, and whether the children ever saw a cookie banner.
+How many elves does it take to change a bulb on the tree? Ten. One to change it, eight to form a ladder, and one to ask whether we still need a tree at all.
+I left Santa a mince pie, a glass of sherry and a pull request. By morning the pie was gone, the sherry was gone, and the review said: looks good to me.
+What do snowmen eat for breakfast? Snowflakes. What do on-call engineers eat on Christmas morning? Whatever they can reach from the laptop at 4am in the dark.
